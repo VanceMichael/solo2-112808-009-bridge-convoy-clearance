@@ -1,0 +1,34 @@
+[
+  {
+    "id": "N1",
+    "from": "WEST",
+    "to": "PIER",
+    "weight_limit": 82000,
+    "width_mm": 4600,
+    "run_minutes": 12
+  },
+  {
+    "id": "N2",
+    "from": "PIER",
+    "to": "EAST",
+    "weight_limit": 76000,
+    "width_mm": 4200,
+    "run_minutes": 15
+  },
+  {
+    "id": "N3",
+    "from": "WEST",
+    "to": "SIDING",
+    "weight_limit": 76000,
+    "width_mm": 4400,
+    "run_minutes": 18
+  },
+  {
+    "id": "N4",
+    "from": "SIDING",
+    "to": "EAST",
+    "weight_limit": 76000,
+    "width_mm": 4300,
+    "run_minutes": 22
+  }
+]

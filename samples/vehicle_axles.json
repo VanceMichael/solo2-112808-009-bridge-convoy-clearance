@@ -1,0 +1,22 @@
+[
+  {
+    "id": "U1",
+    "vehicle": "C1",
+    "largest_axle_kg": 4500
+  },
+  {
+    "id": "U2",
+    "vehicle": "C2",
+    "largest_axle_kg": 11900
+  },
+  {
+    "id": "U3",
+    "vehicle": "C3",
+    "largest_axle_kg": 4500
+  },
+  {
+    "id": "U4",
+    "vehicle": "C4",
+    "largest_axle_kg": 11100
+  }
+]

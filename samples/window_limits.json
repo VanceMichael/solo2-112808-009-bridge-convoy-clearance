@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A1",
+    "window": "W1",
+    "axle_limit": 13000,
+    "wide_threshold_mm": 3050
+  },
+  {
+    "id": "A2",
+    "window": "W2",
+    "axle_limit": 12500,
+    "wide_threshold_mm": 3050
+  },
+  {
+    "id": "A3",
+    "window": "W3",
+    "axle_limit": 12500,
+    "wide_threshold_mm": 3050
+  },
+  {
+    "id": "A4",
+    "window": "W4",
+    "axle_limit": 12000,
+    "wide_threshold_mm": 3050
+  }
+]

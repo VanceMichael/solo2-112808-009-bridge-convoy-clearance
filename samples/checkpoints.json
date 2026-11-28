@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L1",
+    "section": "N2",
+    "terminal": "Term01",
+    "device_seq": 102,
+    "vehicle": "C1",
+    "event": "entered",
+    "observed_at": "2026-12-07T06:30:00Z",
+    "received_at": "2026-12-07T06:30:00Z"
+  },
+  {
+    "id": "L2",
+    "section": "N2",
+    "terminal": "Term01",
+    "device_seq": 103,
+    "vehicle": "C2",
+    "event": "entered",
+    "observed_at": "2026-12-07T06:32:00Z",
+    "received_at": "2026-12-07T06:39:00Z"
+  },
+  {
+    "id": "L3",
+    "section": "N2",
+    "terminal": "Term02",
+    "device_seq": 17,
+    "vehicle": "C1",
+    "event": "exited",
+    "observed_at": "2026-12-07T06:45:00Z",
+    "received_at": "2026-12-07T06:45:00Z"
+  }
+]

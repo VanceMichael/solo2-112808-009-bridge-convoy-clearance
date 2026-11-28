@@ -1,0 +1,30 @@
+[
+  {
+    "id": "C1",
+    "convoy": "Q43",
+    "position": "lead",
+    "width_mm": 2230,
+    "weight_kg": 9000
+  },
+  {
+    "id": "C2",
+    "convoy": "Q43",
+    "position": "load",
+    "width_mm": 4130,
+    "weight_kg": 73800
+  },
+  {
+    "id": "C3",
+    "convoy": "Q43",
+    "position": "rear",
+    "width_mm": 2230,
+    "weight_kg": 9000
+  },
+  {
+    "id": "C4",
+    "convoy": "Q47",
+    "position": "load",
+    "width_mm": 3990,
+    "weight_kg": 63000
+  }
+]

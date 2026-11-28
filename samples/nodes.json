@@ -1,0 +1,18 @@
+[
+  {
+    "id": "WEST",
+    "staging_limit": 4
+  },
+  {
+    "id": "PIER",
+    "staging_limit": 0
+  },
+  {
+    "id": "EAST",
+    "staging_limit": 2
+  },
+  {
+    "id": "SIDING",
+    "staging_limit": 3
+  }
+]

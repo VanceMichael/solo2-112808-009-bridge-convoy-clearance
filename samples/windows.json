@@ -1,0 +1,34 @@
+[
+  {
+    "id": "W1",
+    "section": "N1",
+    "direction": "forward",
+    "from": "2026-12-07T06:15:00Z",
+    "to": "2026-12-07T07:00:00Z",
+    "conflict": "wide_only"
+  },
+  {
+    "id": "W2",
+    "section": "N2",
+    "direction": "forward",
+    "from": "2026-12-07T06:28:00Z",
+    "to": "2026-12-07T07:10:00Z",
+    "conflict": "exclusive"
+  },
+  {
+    "id": "W3",
+    "section": "N2",
+    "direction": "reverse",
+    "from": "2026-12-07T06:54:00Z",
+    "to": "2026-12-07T07:20:00Z",
+    "conflict": "exclusive"
+  },
+  {
+    "id": "W4",
+    "section": "N4",
+    "direction": "forward",
+    "from": "2026-12-07T06:50:00Z",
+    "to": "2026-12-07T07:55:00Z",
+    "conflict": "wide_only"
+  }
+]
