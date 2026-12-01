@@ -8,6 +8,7 @@
   },
   "scripts": {
     "test": "node --test",
-    "sources": "node sources/serve.mjs"
+    "sources": "node sources/serve.mjs",
+    "start": "node src/server.mjs"
   }
 }
